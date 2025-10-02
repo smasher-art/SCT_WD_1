@@ -1,0 +1,74 @@
+.a{
+    font-size: 60px;
+    font-style: italic;
+    font-weight: bold;
+    color: rgb(101, 13, 101);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.b{
+    font-size: 35px;
+    font-style: italic;
+    color: rgba(155, 21, 131, 0.5);
+}
+.nav{
+  margin: 0 20px;
+  display: flex;
+  
+  
+}
+.links{
+  display: flex;
+  gap:150px;
+  margin-left: 550px; 
+  margin-top: 20px; 
+  font-size: large;
+  color: black;
+}
+a:visited{
+  color: purple;
+}
+a:hover{
+  color: rgb(79, 164, 189);
+}
+.table{
+  padding: 5px 10px 5px 10px;
+  height: 550px;
+  width: 1000px;
+ 
+}
+.h2{
+  color: rgb(203, 60, 131);
+  text-decoration: underline;
+  text-align: center;
+  margin-top: 80px;
+  
+}
+.about{
+  padding: 30px 30px 30px 30px;
+}
+.td{
+  font-size:x-large;
+  font-style: oblique;
+  text-align: center;
+}
+.tableabt{
+  margin-top: 90px;
+}
+.bodyabt{
+  background-color: rgb(231, 145, 231);
+}
+.bodyplc{
+  text-align: center;
+  font-size: larger;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.ul{
+  align-content: center;
+  font-size: large;
+  color:chocolate;
+}
+.div{
+  box-shadow: 1px 4px 6px 2px grey;
+} 
+
+
